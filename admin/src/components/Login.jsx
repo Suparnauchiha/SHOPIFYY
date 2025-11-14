@@ -10,7 +10,7 @@ const Login = ({setToken}) => {
         try{
             e.preventDefault()
             //get backendurl from app.jsx-> concayenate the route with the url -> in req bosy provide email, password
-            const response= await axios.post(backendUrl+ '/api/user/admin',{email,password})
+            const response= await axios.post(backendUrl+ 'api/user/admin',{email,password})
             // console.log(response) -- store the token after login through admin portal
             if(response.data.success){
                 setToken(response.data.token)

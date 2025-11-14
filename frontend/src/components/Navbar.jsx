@@ -1,13 +1,13 @@
 import React, { useContext, useState } from 'react'
 import {assets} from '../assets/assets'
 import { Link, NavLink } from 'react-router-dom'
-import { ShopContext ,adminUrl} from '../context/ShopContext';
+import { ShopContext } from '../context/ShopContext';
 const Navbar = () => {
   // close navbar in small screen
   const [visible,setVisible]=useState(false);
 
   //for search functionality : use shopcontext.jsx + searchbar.jsx
-  const {setShowSearch,getCartCount,navigate,token,setToken,setCartItems}= useContext(ShopContext)
+  const {setShowSearch,getCartCount,navigate,token,setToken,setCartItems,adminUrl}= useContext(ShopContext)
 
   const logout=()=>{
     navigate('/login')
