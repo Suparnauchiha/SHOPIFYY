@@ -74,6 +74,11 @@ const onChangeHandler = (event) => {
 
   const onSubmitHandler=async(event)=>{
     event.preventDefault();
+     if (!token) {
+    toast.error("Please login to place an order");
+    navigate('/login');
+    return;
+  }
     try{
       let orderItems=[]
       //add all product from cartItem
