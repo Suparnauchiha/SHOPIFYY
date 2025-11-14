@@ -17,6 +17,7 @@ const ShopContextProvider=(props)=>{
 
     //backendurl
     const backendUrl=import.meta.env.VITE_BACKEND_URL
+    const adminUrl=import.meta.env.VITE_ADMIN_URL
 
     //for search icon funality
     const [search,setSearch]=useState('');
@@ -205,7 +206,7 @@ const [cartItems, setCartItems] = useState(() => {
         search,setSearch,showSearch,setShowSearch,
         cartItems,addToCart,setCartItems,
         getCartCount,updateQuantity,
-        getCartAmount,navigate, backendUrl
+        getCartAmount,navigate, backendUrl,adminUrl
         ,setToken,token,setProducts,getUserCart
     }
 
