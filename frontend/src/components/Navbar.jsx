@@ -50,6 +50,10 @@ const Navbar = () => {
             <hr className='w-2/4 border-none h-[1.5px] bg-gray-700 hidden' /> 
 
           </NavLink>
+          <NavLink target="_blank" to="https://shopifyy-admin.vercel.app/" className="flex flex-col items-center gap-1 ">
+          <a  className="border px-5 text-sm py-1 rounded-full -mt-1">Admin Panel</a>
+          <hr className="w-2/4 border-none h-[1.5px] bg-gray-700 hidden" />
+        </NavLink>
         </ul>
 
         {/* rigth side search icon,profile,*/}
